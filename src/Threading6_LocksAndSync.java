@@ -1,4 +1,4 @@
-public class Th6_LocksAndSync {
+public class Threading6_LocksAndSync {
     public static void main(String[] args) {
 
     }
